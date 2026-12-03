@@ -4,7 +4,7 @@
 
 Welcome to the swamp! **Ivan's Style Swamp** is an interactive dress-up game for Ivan the Gator, the mascot of Compass High School. This application allows users to customize Ivan with various outfits, accessories, and backgrounds, then save their creations.
 
-[**🚀 Play the Live Game Here**](https://compass-high-school.github.io/ivans-style-swamp/)
+[**🚀 Play the Live Game Here**](https://games.compasshighschool.com/ivans-style-swamp/)
 
 ---
 
@@ -14,7 +14,7 @@ Welcome to the swamp! **Ivan's Style Swamp** is an interactive dress-up game for
 - **Build Tool:** [Vite 7](https://vitejs.dev/) (utilizing `import.meta.glob` for dynamic asset loading)
 - **Styling:** [Tailwind CSS 3](https://tailwindcss.com/)
 - **Icons:** [Lucide React](https://lucide.dev/)
-- **Deployment:** GitHub Pages
+- **Browser edition:** Compass Games
 
 ---
 
@@ -126,17 +126,13 @@ npm run dev
 npm run lint
 ```
 
-### 4. Build & Deployment
+### 4. Local build
 To build the project:
 ```bash
 npm run build
 ```
 
-The project is configured to deploy to GitHub Pages via the `gh-pages` package:
-```bash
-npm run deploy
-```
-*Note: Ensure `vite.config.js` has the correct `base` property set to your repository name (currently set to `ivans-style-swamp`).*
+Compass Games hosts the current browser edition. This repository preserves the original game for local play and learning.
 
 ---
 
